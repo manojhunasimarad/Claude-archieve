@@ -1,39 +1,40 @@
-# Radar · Mon 30 Nov 2026
+# Radar · Tue 01 Dec 2026
 
-_19 new items, about 10 minutes. Nothing here has been shown before._
+_20 new items, about 10 minutes. Nothing here has been shown before._
 
-**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 36 days (05 Jan)
+**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 35 days (05 Jan)
 
 ## New papers on your topics
 
-1. **[CoptV2X: Coupling-Aware Bilevel Optimization for V2X Perception Model Compression and Backend Scheduling](https://arxiv.org/abs/2611.37501)**: Cooperative vehicle-to-everything (V2X) perception extends sensing coverage, but deploying its computationally demanding models on resource-constrained edge devices requires balancing accuracy, latenc _(Edge AI, pruning, quantization)_
-2. **[Nexus: Empowering Every Device with Safe On-Device AI](https://arxiv.org/abs/2611.36245)**: Everyday devices such as phones, laptops and desktops can now run language models offline, but they are compute-constrained and typically have between 8 and 32 GB of memory, and a model that fits one  _(Edge AI, pruning, quantization)_
-3. **[NibbleFlow: Sign-Exponent-Mantissa Refinement for 4-Bit Optical Flow](https://arxiv.org/abs/2611.35978)**: Accurate optical flow relies on iterative refinement, yet the edge accelerators that small robots and other devices on batteries carry execute only static integer graphs and often leave just 4 bits pe _(Edge AI, pruning, quantization)_
-4. **[Device-Tier Heterogeneity in Federated Health-Risk Scoring: A Measured Study on Consumer Edge Nodes](https://arxiv.org/abs/2611.35495)**: Consumer health platforms increasingly run federated learning on home edge nodes so that raw clinical data never leaves the household. _(Federated learning: vehicles, edge, communication)_
-5. **[KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models](https://arxiv.org/abs/2611.36547)**: Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular way to reduce the size of MoE models. _(Edge AI, pruning, quantization)_
-6. **[Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring](https://arxiv.org/abs/2611.36273)**: Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. _(Edge AI, pruning, quantization)_
+1. **[Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?](https://arxiv.org/abs/2611.41807)**: Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. _(Small and efficient language models)_
+2. **[DIAPASON: Quantization-Aware Self-Distillation for Classification and Dense Prediction on the GAP9 Microcontroller](https://arxiv.org/abs/2611.39696)**: Neural accelerators can run deep networks on microcontrollers, whose memory is limited. _(Edge AI, pruning, quantization)_
+3. **[ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation](https://arxiv.org/abs/2611.39103)**: Deploying vision-and-language navigation (VLN) models on resource-constrained robots requires balancing inference cost with navigation performance. _(Edge AI, pruning, quantization)_
+4. **[Multiplier-less Neural Network Inference for Low-Power Embedded LSTMs](https://arxiv.org/abs/2611.38224)**: Constrained-Hamming Quantization is a fixed-point quantization framework designed to reduce energy consumption in power-constrained edge devices, particularly for neural networks dominated by multiply _(Edge AI, pruning, quantization)_
+5. **[Predicting Training Exposure and Response Reliability in a Small Language Model with a Two-Expert Architecture](https://arxiv.org/abs/2611.40760)**: Can a language model distinguish information encountered during training from information it cannot reliably reproduce? This study investigates this question using controlled fine-tuning of Qwen3-0.6B _(Small and efficient language models)_
+6. **[StreamHD: A Streaming FPGA Architecture for Graph Classification with Hyperdimensional Computing](https://arxiv.org/abs/2611.41866)**: Real-time, energy-efficient inference on edge devices is essential for graph classification across a range of applications. _(Edge AI, pruning, quantization)_
+7. **[Partition-Resolved Self-Diagnosing Quantum Hall Arrays using Star-Mesh Topologies](https://arxiv.org/abs/2611.41352)**: The use of quantized Hall array resistance standards requires verifying that element quantization has not broken down without exhaustive per-element testing. _(Edge AI, pruning, quantization)_
+8. **[Noise as Pruning: Quadratic-Form Minimization for Neural Networks on Noisy Hardware](https://arxiv.org/abs/2611.40982)**: Partial minimization of a quadratic form (PMQ), which minimizes a quadratic form over a subset of variables while the other variables are fixed, underlies second-order pruning methods such as Optimal  _(Edge AI, pruning, quantization)_
 
 ## Trending in AI research today
 
-- **[EponaX: Recipes for Training and Deploying World-Action Models in the Real World](https://huggingface.co/papers/2611.35081)** · 93 upvotes: World-action models promise to turn predictive scene representations directly into driving decisions. _(matches: vehicle)_
-- **[BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization](https://huggingface.co/papers/2611.24578)** · 70 upvotes: Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. _(matches: language model, transformer)_
-- **[LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction](https://huggingface.co/papers/2611.36088)** · 54 upvotes: Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use.
-- **[MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172)** · 44 upvotes: MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work.
-- **[LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](https://huggingface.co/papers/2611.37375)** · 35 upvotes: A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. _(matches: agent)_
+- **[AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](https://huggingface.co/papers/2611.38800)** · 97 upvotes: As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. _(matches: llm, language model, agent)_
+- **[LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://huggingface.co/papers/2611.34821)** · 91 upvotes: Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths.
+- **[EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory](https://huggingface.co/papers/2611.36464)** · 76 upvotes: Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. _(matches: language model, agent)_
+- **[Skill-Venus: Towards Agent-Oriented Skill Search](https://huggingface.co/papers/2611.38132)** · 74 upvotes: As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. _(matches: llm, language model, agent)_
+- **[When Does Temporal Grounding Help Video Reasoning?](https://huggingface.co/papers/2611.37452)** · 66 upvotes: Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question.
 
 ## Rising repos (created in the last 14 days)
 
-- **[mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui)** · 625 stars · Python: Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).
-- **[closure5573/facefusion-fp8](https://github.com/closure5573/facefusion-fp8)** · 405 stars · Python: FaceFusion — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8).
-- **[lrahimi24/applio-fp8](https://github.com/lrahimi24/applio-fp8)** · 395 stars · Python: Applio — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.1.6).
+- **[brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning)** · 400 stars · Python: Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.
+- **[Im-xRay/KHKT27](https://github.com/Im-xRay/KHKT27)** · 18 stars · C++: KHKT27 (ViSEF 2027 -> Regeneron ISEF): Standalone TinyML computer vision running INT8 YOLOv8n on ESP32-S3 (8MB OPI PSRAM) for agricultural ripeness & disease so
 
 ## Worth reading on Hacker News
 
-- **[Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)** · 633 points, [307 comments](https://news.ycombinator.com/item?id=50686688)
-- **[Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)** · 94 points, [87 comments](https://news.ycombinator.com/item?id=50687817)
-- **[The End of Robot Learning and the Last Research Agenda](https://vedder.io/misc/end_of_robot_learning.html)** · 70 points, [38 comments](https://news.ycombinator.com/item?id=50692592)
-- **[Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)** · 840 points, [370 comments](https://news.ycombinator.com/item?id=50690685)
-- **[Google account banned due to Gemini usage?](https://twitter.com/complex_maths/status/2126864616538165581)** · 579 points, [368 comments](https://news.ycombinator.com/item?id=50687973)
+- **[A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)** · 419 points, [68 comments](https://news.ycombinator.com/item?id=50702171)
+- **[DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)** · 256 points, [200 comments](https://news.ycombinator.com/item?id=50703563)
+- **[Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)** · 151 points, [65 comments](https://news.ycombinator.com/item?id=50713581)
+- **[Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)** · 768 points, [413 comments](https://news.ycombinator.com/item?id=50707834)
+- **[Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/)** · 622 points, [475 comments](https://news.ycombinator.com/item?id=50707866)
 
 ---
 Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
