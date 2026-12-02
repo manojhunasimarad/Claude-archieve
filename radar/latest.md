@@ -1,40 +1,39 @@
-# Radar · Tue 01 Dec 2026
+# Radar · Thu 03 Dec 2026
 
-_20 new items, about 10 minutes. Nothing here has been shown before._
+_19 new items, about 10 minutes. Nothing here has been shown before._
 
-**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 35 days (05 Jan)
+**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 33 days (05 Jan)
 
 ## New papers on your topics
 
-1. **[Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?](https://arxiv.org/abs/2611.41807)**: Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. _(Small and efficient language models)_
-2. **[DIAPASON: Quantization-Aware Self-Distillation for Classification and Dense Prediction on the GAP9 Microcontroller](https://arxiv.org/abs/2611.39696)**: Neural accelerators can run deep networks on microcontrollers, whose memory is limited. _(Edge AI, pruning, quantization)_
-3. **[ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation](https://arxiv.org/abs/2611.39103)**: Deploying vision-and-language navigation (VLN) models on resource-constrained robots requires balancing inference cost with navigation performance. _(Edge AI, pruning, quantization)_
-4. **[Multiplier-less Neural Network Inference for Low-Power Embedded LSTMs](https://arxiv.org/abs/2611.38224)**: Constrained-Hamming Quantization is a fixed-point quantization framework designed to reduce energy consumption in power-constrained edge devices, particularly for neural networks dominated by multiply _(Edge AI, pruning, quantization)_
-5. **[Predicting Training Exposure and Response Reliability in a Small Language Model with a Two-Expert Architecture](https://arxiv.org/abs/2611.40760)**: Can a language model distinguish information encountered during training from information it cannot reliably reproduce? This study investigates this question using controlled fine-tuning of Qwen3-0.6B _(Small and efficient language models)_
-6. **[StreamHD: A Streaming FPGA Architecture for Graph Classification with Hyperdimensional Computing](https://arxiv.org/abs/2611.41866)**: Real-time, energy-efficient inference on edge devices is essential for graph classification across a range of applications. _(Edge AI, pruning, quantization)_
-7. **[Partition-Resolved Self-Diagnosing Quantum Hall Arrays using Star-Mesh Topologies](https://arxiv.org/abs/2611.41352)**: The use of quantized Hall array resistance standards requires verifying that element quantization has not broken down without exhaustive per-element testing. _(Edge AI, pruning, quantization)_
-8. **[Noise as Pruning: Quadratic-Form Minimization for Neural Networks on Noisy Hardware](https://arxiv.org/abs/2611.40982)**: Partial minimization of a quadratic form (PMQ), which minimizes a quadratic form over a subset of variables while the other variables are fixed, underlies second-order pruning methods such as Optimal  _(Edge AI, pruning, quantization)_
+1. **[TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](https://arxiv.org/abs/2612.01891)**: In this technical report, we introduce TranscribePsy-250M, a family of compact multilingual speech recognition models for on-device use. _(Edge AI, pruning, quantization)_
+2. **[Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?](https://arxiv.org/abs/2612.01766)**: Visual-token reduction methods for vision-language models claim to prune or merge most image tokens without hurting accuracy, promising substantial inference speedups. _(Edge AI, pruning, quantization)_
+3. **[TriSpark: A Sparse Ternary Spiking Transformer with Event-Driven Acceleration on Edge FPGAs](https://arxiv.org/abs/2612.01314)**: Spiking Transformers have shown strong potential for image classification, but their deployment on resource-constrained edge devices remains difficult due to the limited representation capability of b _(Edge AI, pruning, quantization)_
+4. **[Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency](https://arxiv.org/abs/2612.01130)**: Retrieval-augmented generation (RAG) can condition language-model responses on external evidence, but its usefulness in legal settings depends on more than fluent text generation. _(Small and efficient language models)_
+5. **[Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow Solvers](https://arxiv.org/abs/2612.01303)**: Large language models (LLMs) can write simulation code, yet a solver that runs may still converge at the wrong rate or to the wrong answer. _(Small and efficient language models)_
+6. **[CardiacJEPA: Structure-Aware Joint Embedding Prediction for Cardiac Representation Learning](https://arxiv.org/abs/2612.01209)**: Recovering complete 3D cardiac surfaces from sparse imaging contours is challenging because cine MRI may contain sparse or misaligned slices, while echocardiographic views require spatial localization _(Cardiac MRI segmentation (Philips work))_
+7. **[The Slippery Slope: Dose-Controlled Measurement of Reward-Gaming Behavior in a Small Language Model](https://arxiv.org/abs/2612.00967)**: How does the dose of corruption fine-tuning affect how often a language model misreports a fact supplied in its prompt? How does that dose affect what an activation probe can measure afterward? We stu _(Small and efficient language models)_
+8. **[On the Shoulders of Giants: Slimmable Graph Condensation through Second-Order Influence Maximization](https://arxiv.org/abs/2612.00633)**: Graph Neural Networks (GNNs) have emerged as the predominant tool for analyzing graph data. _(Federated learning: vehicles, edge, communication)_
 
 ## Trending in AI research today
 
-- **[AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](https://huggingface.co/papers/2611.38800)** · 97 upvotes: As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. _(matches: llm, language model, agent)_
-- **[LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://huggingface.co/papers/2611.34821)** · 91 upvotes: Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths.
-- **[EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory](https://huggingface.co/papers/2611.36464)** · 76 upvotes: Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. _(matches: language model, agent)_
-- **[Skill-Venus: Towards Agent-Oriented Skill Search](https://huggingface.co/papers/2611.38132)** · 74 upvotes: As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. _(matches: llm, language model, agent)_
-- **[When Does Temporal Grounding Help Video Reasoning?](https://huggingface.co/papers/2611.37452)** · 66 upvotes: Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question.
+- **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)** · 140 upvotes: The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. _(matches: agent)_
+- **[Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://huggingface.co/papers/2612.02428)** · 118 upvotes: Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator.
+- **[AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://huggingface.co/papers/2611.41434)** · 102 upvotes: Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. _(matches: llm, language model, agent)_
+- **[EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](https://huggingface.co/papers/2611.41901)** · 86 upvotes: Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. _(matches: agent)_
+- **[EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](https://huggingface.co/papers/2612.02431)** · 62 upvotes: Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context.
 
 ## Rising repos (created in the last 14 days)
 
-- **[brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning)** · 400 stars · Python: Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.
-- **[Im-xRay/KHKT27](https://github.com/Im-xRay/KHKT27)** · 18 stars · C++: KHKT27 (ViSEF 2027 -> Regeneron ISEF): Standalone TinyML computer vision running INT8 YOLOv8n on ESP32-S3 (8MB OPI PSRAM) for agricultural ripeness & disease so
+- **[omgajjar1976/rdk-x5-parallax](https://github.com/omgajjar1976/rdk-x5-parallax)** · 39 stars · Python: Parallax: stereo hardware-in-the-loop for the RDK X5. YOLO11m on the BPU with per-object stereo distance, checked against a tape measure; a Webots + SUMO simula
+- **[Ockersz/ThesisSketch](https://github.com/Ockersz/ThesisSketch)** · 17 stars · TypeScript: Free, zero-signup browser studio for thesis & final-year project diagrams, 28+ templates, IEEE print themes, 300-DPI PNG/SVG export & LaTeX figures.
 
 ## Worth reading on Hacker News
 
-- **[A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)** · 419 points, [68 comments](https://news.ycombinator.com/item?id=50702171)
-- **[DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)** · 256 points, [200 comments](https://news.ycombinator.com/item?id=50703563)
-- **[Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)** · 151 points, [65 comments](https://news.ycombinator.com/item?id=50713581)
-- **[Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)** · 768 points, [413 comments](https://news.ycombinator.com/item?id=50707834)
-- **[Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/)** · 622 points, [475 comments](https://news.ycombinator.com/item?id=50707866)
+- **[Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)** · 88 points, [19 comments](https://news.ycombinator.com/item?id=50731215)
+- **[Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss)** · 78 points, [54 comments](https://news.ycombinator.com/item?id=50733838)
+- **[Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)** · 2065 points, [836 comments](https://news.ycombinator.com/item?id=50722317)
+- **[NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)** · 1400 points, [795 comments](https://news.ycombinator.com/item?id=50730738)
 
 ---
 Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
