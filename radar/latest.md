@@ -1,39 +1,29 @@
-# Radar · Thu 03 Dec 2026
+# Radar · Fri 04 Dec 2026
 
-_19 new items, about 10 minutes. Nothing here has been shown before._
+_12 new items, about 6 minutes. Nothing here has been shown before._
 
-**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 33 days (05 Jan)
-
-## New papers on your topics
-
-1. **[TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](https://arxiv.org/abs/2612.01891)**: In this technical report, we introduce TranscribePsy-250M, a family of compact multilingual speech recognition models for on-device use. _(Edge AI, pruning, quantization)_
-2. **[Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?](https://arxiv.org/abs/2612.01766)**: Visual-token reduction methods for vision-language models claim to prune or merge most image tokens without hurting accuracy, promising substantial inference speedups. _(Edge AI, pruning, quantization)_
-3. **[TriSpark: A Sparse Ternary Spiking Transformer with Event-Driven Acceleration on Edge FPGAs](https://arxiv.org/abs/2612.01314)**: Spiking Transformers have shown strong potential for image classification, but their deployment on resource-constrained edge devices remains difficult due to the limited representation capability of b _(Edge AI, pruning, quantization)_
-4. **[Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency](https://arxiv.org/abs/2612.01130)**: Retrieval-augmented generation (RAG) can condition language-model responses on external evidence, but its usefulness in legal settings depends on more than fluent text generation. _(Small and efficient language models)_
-5. **[Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow Solvers](https://arxiv.org/abs/2612.01303)**: Large language models (LLMs) can write simulation code, yet a solver that runs may still converge at the wrong rate or to the wrong answer. _(Small and efficient language models)_
-6. **[CardiacJEPA: Structure-Aware Joint Embedding Prediction for Cardiac Representation Learning](https://arxiv.org/abs/2612.01209)**: Recovering complete 3D cardiac surfaces from sparse imaging contours is challenging because cine MRI may contain sparse or misaligned slices, while echocardiographic views require spatial localization _(Cardiac MRI segmentation (Philips work))_
-7. **[The Slippery Slope: Dose-Controlled Measurement of Reward-Gaming Behavior in a Small Language Model](https://arxiv.org/abs/2612.00967)**: How does the dose of corruption fine-tuning affect how often a language model misreports a fact supplied in its prompt? How does that dose affect what an activation probe can measure afterward? We stu _(Small and efficient language models)_
-8. **[On the Shoulders of Giants: Slimmable Graph Condensation through Second-Order Influence Maximization](https://arxiv.org/abs/2612.00633)**: Graph Neural Networks (GNNs) have emerged as the predominant tool for analyzing graph data. _(Federated learning: vehicles, edge, communication)_
+**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 32 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 75 days (17 Feb)
 
 ## Trending in AI research today
 
-- **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)** · 140 upvotes: The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. _(matches: agent)_
-- **[Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://huggingface.co/papers/2612.02428)** · 118 upvotes: Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator.
-- **[AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://huggingface.co/papers/2611.41434)** · 102 upvotes: Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. _(matches: llm, language model, agent)_
-- **[EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](https://huggingface.co/papers/2611.41901)** · 86 upvotes: Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. _(matches: agent)_
-- **[EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](https://huggingface.co/papers/2612.02431)** · 62 upvotes: Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context.
+- **[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://huggingface.co/papers/2612.04362)** · 186 upvotes: Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. _(matches: robot)_
+- **[Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://huggingface.co/papers/2612.03216)** · 93 upvotes: Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Mo _(matches: language model, transformer)_
+- **[WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://huggingface.co/papers/2612.01618)** · 77 upvotes: We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. _(matches: transformer)_
+- **[DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://huggingface.co/papers/2612.03900)** · 62 upvotes: Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. _(matches: distillation)_
+- **[Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding](https://huggingface.co/papers/2612.04349)** · 59 upvotes: Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). _(matches: language model)_
 
 ## Rising repos (created in the last 14 days)
 
-- **[omgajjar1976/rdk-x5-parallax](https://github.com/omgajjar1976/rdk-x5-parallax)** · 39 stars · Python: Parallax: stereo hardware-in-the-loop for the RDK X5. YOLO11m on the BPU with per-object stereo distance, checked against a tape measure; a Webots + SUMO simula
-- **[Ockersz/ThesisSketch](https://github.com/Ockersz/ThesisSketch)** · 17 stars · TypeScript: Free, zero-signup browser studio for thesis & final-year project diagrams, 28+ templates, IEEE print themes, 300-DPI PNG/SVG export & LaTeX figures.
+- **[enwove/flyx](https://github.com/enwove/flyx)** · 235 stars · C++: FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.
+- **[scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended)** · 211 stars: Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.
+- **[ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub)** · 211 stars: Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Window
+- **[wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui)** · 260 stars · TypeScript: Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.
 
 ## Worth reading on Hacker News
 
-- **[Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)** · 88 points, [19 comments](https://news.ycombinator.com/item?id=50731215)
-- **[Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss)** · 78 points, [54 comments](https://news.ycombinator.com/item?id=50733838)
-- **[Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)** · 2065 points, [836 comments](https://news.ycombinator.com/item?id=50722317)
-- **[NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)** · 1400 points, [795 comments](https://news.ycombinator.com/item?id=50730738)
+- **[Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)** · 283 points, [83 comments](https://news.ycombinator.com/item?id=50740535)
+- **[I wish we’d stop talking about how we’re going to cure cancer](https://www.science.org/content/blog-post/stop-it-just-stop-it)** · 1244 points, [776 comments](https://news.ycombinator.com/item?id=50744748)
+- **[Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)** · 814 points, [202 comments](https://news.ycombinator.com/item?id=50749376)
 
 ---
-Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
+Sources: arXiv failed (TimeoutError: The read operation timed out) · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
