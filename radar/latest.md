@@ -1,43 +1,35 @@
-# Radar · Sat 05 Dec 2026
+# Radar · Sun 06 Dec 2026
 
-_23 new items, about 12 minutes. Nothing here has been shown before._
+_15 new items, about 8 minutes. Nothing here has been shown before._
 
-**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 31 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 74 days (17 Feb)
+**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 30 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 73 days (17 Feb)
 
 ## New papers on your topics
 
-1. **[Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls](https://arxiv.org/abs/2612.05714)**: On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy efficiency. _(Edge AI, pruning, quantization)_
-2. **[Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights](https://arxiv.org/abs/2612.05434)**: Segmentation networks deployed to inspect civil infrastructure lose accuracy when their weights are corrupted, compressed for edge devices or exposed to new imaging conditions, and retraining is often _(Edge AI, pruning, quantization)_
-3. **[Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning](https://arxiv.org/abs/2612.04106)**: Job-person matching is a core component of recruitment platforms. _(Small and efficient language models)_
-4. **[Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations](https://arxiv.org/abs/2612.02971)**: Pixel-level grounding enables multimodal large language models (MLLMs) to translate visual understanding into precise interactions for AI assistants and embodied agents. _(Small and efficient language models)_
-5. **[Fed-LgDb: Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning](https://arxiv.org/abs/2612.02523)**: The Internet of Vehicles (IoV) enables connected vehicles to collaboratively support intelligent transportation applications, i.e., cooperative perception, traffic prediction, and autonomous driving. _(Federated learning: vehicles, edge, communication)_
-6. **[Guará 0.8B: A Small Language Model for Brazilian Contexts](https://arxiv.org/abs/2612.05680)**: We present Guará 0.8B, a small language model for Brazilian contexts obtained through continued pretraining and instruction tuning of Qwen3.5 0.8B Base. _(Small and efficient language models)_
-7. **[When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks](https://arxiv.org/abs/2612.05231)**: When small language models (SLMs) are deployed for narrow tasks, adapting them with a small number of labeled samples can substantially improve performance. _(Small and efficient language models)_
-8. **[Common decoherence sweet-spots in hole spin qubits with aligned quantization axes](https://arxiv.org/abs/2612.04055)**: The strong spin-orbit interaction of holes enables fast and local qubit control, but also couples spin qubits to charge noise. _(Edge AI, pruning, quantization)_
+1. **[An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks](https://arxiv.org/abs/2612.03245)**: Wireless Sensor Networks and the Internet of Things are increasingly vulnerable to routing attacks. _(Federated learning: vehicles, edge, communication)_
+2. **[Dimensional and compositional control of coherent transport in direct-bandgap GeSn](https://arxiv.org/abs/2612.05900)**: GeSn is emerging as a key group-IV semiconductor for future electronic, photonic, and quantum technologies due to its highly tunable band structure and compatibility with Si manufacturing. _(Edge AI, pruning, quantization)_
+3. **[Thoughtful Prediction for Data-Efficient Pretraining](https://arxiv.org/abs/2612.05253)**: As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. _(Small and efficient language models)_
 
 ## Trending in AI research today
 
-- **[Time to Ground: Can GUI Grounding Match Human Efficiency?](https://huggingface.co/papers/2611.41659)** · 277 upvotes: GUI tasks require repeated visual grounding, whose efficiency is key to completion time. _(matches: agent)_
-- **[PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act](https://huggingface.co/papers/2612.00725)** · 233 upvotes: As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize sc _(matches: language model, agent)_
-- **[Recurloop Transformer: Superposition Across Depth and Tokens](https://huggingface.co/papers/2612.03907)** · 118 upvotes: Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data r _(matches: language model, transformer)_
-- **[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://huggingface.co/papers/2612.05086)** · 88 upvotes: Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. _(matches: agent)_
-- **[Agentic Geometric Perception](https://huggingface.co/papers/2612.06322)** · 72 upvotes: AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. _(matches: agent)_
+- **[AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://huggingface.co/papers/2612.05524)** · 49 upvotes: Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. _(matches: distillation)_
+- **[USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://huggingface.co/papers/2612.03411)** · 46 upvotes: Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. _(matches: robot, agent)_
+- **[PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](https://huggingface.co/papers/2612.02018)** · 43 upvotes: Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, an _(matches: agent)_
+- **[From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://huggingface.co/papers/2612.05163)** · 39 upvotes: Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. _(matches: agent)_
+- **[Grounded Policy Learning for Computer Use Agents](https://huggingface.co/papers/2612.04357)** · 39 upvotes: Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. _(matches: language model, agent)_
 
 ## Rising repos (created in the last 14 days)
 
-- **[arnepeine/spot](https://github.com/arnepeine/spot)** · 32 stars · Python: Trains in 10 minutes. Runs in 100 ms. Open source, multilingual, European. A new class of tiny language models: single-purpose, output-typed micro experts.
-- **[okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)** · 512 stars: AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI a
-- **[Aryan95614/anvil-rt](https://github.com/Aryan95614/anvil-rt)** · 153 stars · Rust: Anvil-1: 323.4ms Rust + CUDA / cuda-oxide runtime for Physical Intelligence's 3.3B Pi0.5 VLA policy in <4.8GB on an 8GB Jetson Orin Nano, GeForce RTX, or Mac
-- **[nmjfry/active-vision-transformers](https://github.com/nmjfry/active-vision-transformers)** · 122 stars · Python: Active Vision Transformers 👁️ foveated ViTs with persistent memory. Up to 10x fewer FLOPs, runs DINOv3-B at up to 90fps on iPhone 13. Pretrained models & code f
-- **[rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api)** · 516 stars: Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.
-- **[l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)** · 407 stars · Jupyter Notebook: How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释
+- **[Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn)** · 272 stars · Python: Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.
 
 ## Worth reading on Hacker News
 
-- **[Open Source Volumetric Capture](https://ritmps.github.io/chumps/)** · 157 points, [1 comments](https://news.ycombinator.com/item?id=50764457)
-- **[C64 3D first person game written in assembly by an LLM](https://github.com/needlestack/lest-c64)** · 119 points, [45 comments](https://news.ycombinator.com/item?id=50765708)
-- **[Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)** · 881 points, [607 comments](https://news.ycombinator.com/item?id=50762585)
-- **[Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/)** · 684 points, [276 comments](https://news.ycombinator.com/item?id=50759957)
+- **[Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)** · 404 points, [139 comments](https://news.ycombinator.com/item?id=50774578)
+- **[The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)** · 298 points, [100 comments](https://news.ycombinator.com/item?id=50779419)
+- **[Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/)** · 69 points, [40 comments](https://news.ycombinator.com/item?id=50779417)
+- **[Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)** · 63 points, [7 comments](https://news.ycombinator.com/item?id=50780294)
+- **[Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)** · 1143 points, [470 comments](https://news.ycombinator.com/item?id=50772169)
+- **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)** · 1088 points, [731 comments](https://news.ycombinator.com/item?id=50775641)
 
 ---
 Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
