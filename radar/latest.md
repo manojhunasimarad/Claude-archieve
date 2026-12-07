@@ -1,35 +1,38 @@
-# Radar · Sun 06 Dec 2026
+# Radar · Mon 07 Dec 2026
 
-_15 new items, about 8 minutes. Nothing here has been shown before._
+_18 new items, about 9 minutes. Nothing here has been shown before._
 
-**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 30 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 73 days (17 Feb)
+**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 29 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 72 days (17 Feb)
 
 ## New papers on your topics
 
-1. **[An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks](https://arxiv.org/abs/2612.03245)**: Wireless Sensor Networks and the Internet of Things are increasingly vulnerable to routing attacks. _(Federated learning: vehicles, edge, communication)_
-2. **[Dimensional and compositional control of coherent transport in direct-bandgap GeSn](https://arxiv.org/abs/2612.05900)**: GeSn is emerging as a key group-IV semiconductor for future electronic, photonic, and quantum technologies due to its highly tunable band structure and compatibility with Si manufacturing. _(Edge AI, pruning, quantization)_
-3. **[Thoughtful Prediction for Data-Efficient Pretraining](https://arxiv.org/abs/2612.05253)**: As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. _(Small and efficient language models)_
+1. **[From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge](https://arxiv.org/abs/2612.06692)**: Detectors on fixed cameras run every channel of a network trained for all scenes. _(Edge AI, pruning, quantization)_
+2. **[Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64](https://arxiv.org/abs/2612.07540)**: Cryptanalytic model extraction recovers the parameters of a neural network, up to its symmetries, from black-box queries alone. _(Edge AI, pruning, quantization)_
+3. **[CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks](https://arxiv.org/abs/2612.07453)**: Trajectory similarity learning is fundamental to trajectory data mining and is increasingly important as edge devices and unmanned aerial systems generate massive trajectory data. _(Federated learning: vehicles, edge, communication)_
+4. **[Watching the Forward Pass: Planted Sparse Payloads under Weight Audits, Excision and a Runtime Activation Monitor in Small Language Models](https://arxiv.org/abs/2612.07314)**: We plant inert trigger-to-marker payloads in ten feed-forward neurons of three small language models (Qwen3-0.6B, Qwen2.5-0.5B, SmolLM2-360M) and apply three defences to the 54 accepted payloads, each _(Small and efficient language models)_
+5. **[The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems](https://arxiv.org/abs/2612.06438)**: It is an established practice in cyber-physical systems such as satellites to couple AI-based classifiers with error codes on communication links. _(Federated learning: vehicles, edge, communication)_
 
 ## Trending in AI research today
 
-- **[AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://huggingface.co/papers/2612.05524)** · 49 upvotes: Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. _(matches: distillation)_
-- **[USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://huggingface.co/papers/2612.03411)** · 46 upvotes: Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. _(matches: robot, agent)_
-- **[PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](https://huggingface.co/papers/2612.02018)** · 43 upvotes: Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, an _(matches: agent)_
-- **[From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://huggingface.co/papers/2612.05163)** · 39 upvotes: Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. _(matches: agent)_
-- **[Grounded Policy Learning for Computer Use Agents](https://huggingface.co/papers/2612.04357)** · 39 upvotes: Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. _(matches: language model, agent)_
+- **[ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](https://huggingface.co/papers/2612.04464)** · 63 upvotes: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate _(matches: agent)_
+- **[Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](https://huggingface.co/papers/2612.06137)** · 41 upvotes: Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints _(matches: agent)_
+- **[MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](https://huggingface.co/papers/2612.07395)** · 35 upvotes: Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups.
+- **[Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing](https://huggingface.co/papers/2612.06310)** · 35 upvotes: Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source 
+- **[WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://huggingface.co/papers/2612.05396)** · 35 upvotes: Interactive world models must follow navigation commands and preserve spatial memory over long interactions.
 
 ## Rising repos (created in the last 14 days)
 
-- **[Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn)** · 272 stars · Python: Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.
+- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** · 1,438 stars · JavaScript: Game-Anything: Play Games. Learn Anything
+- **[EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** · 367 stars · Rust: Blender MCP, in Rust. 20x faster tool calls.
 
 ## Worth reading on Hacker News
 
-- **[Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)** · 404 points, [139 comments](https://news.ycombinator.com/item?id=50774578)
-- **[The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)** · 298 points, [100 comments](https://news.ycombinator.com/item?id=50779419)
-- **[Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/)** · 69 points, [40 comments](https://news.ycombinator.com/item?id=50779417)
-- **[Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)** · 63 points, [7 comments](https://news.ycombinator.com/item?id=50780294)
-- **[Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)** · 1143 points, [470 comments](https://news.ycombinator.com/item?id=50772169)
-- **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)** · 1088 points, [731 comments](https://news.ycombinator.com/item?id=50775641)
+- **[LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)** · 954 points, [313 comments](https://news.ycombinator.com/item?id=50783703)
+- **[Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw)** · 187 points, [60 comments](https://news.ycombinator.com/item?id=50788025)
+- **[Learnings from running an LLM honeypot network](https://vectoral.com/blog/llm-honeypot-network)** · 104 points, [19 comments](https://news.ycombinator.com/item?id=50787125)
+- **[Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents)** · 94 points, [77 comments](https://news.ycombinator.com/item?id=50790538)
+- **[Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)** · 910 points, [319 comments](https://news.ycombinator.com/item?id=50784883)
+- **[Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)** · 648 points, [362 comments](https://news.ycombinator.com/item?id=50787332)
 
 ---
 Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
