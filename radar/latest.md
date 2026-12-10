@@ -1,37 +1,36 @@
-# Radar · Wed 09 Dec 2026
+# Radar · Thu 10 Dec 2026
 
-_17 new items, about 8 minutes. Nothing here has been shown before._
+_16 new items, about 8 minutes. Nothing here has been shown before._
 
-**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 27 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 70 days (17 Feb)
+**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 26 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 69 days (17 Feb)
 
 ## New papers on your topics
 
-1. **[Blaze: Portable ML Compilation From Plain Loops for Humans and Agents](https://arxiv.org/abs/2612.13627)**: Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. _(Edge AI, pruning, quantization)_
-2. **[Query-Aware Layer Pruning for On-Device Video VLMs](https://arxiv.org/abs/2612.12571)**: Video vision-language models (VLMs) process a massive number of visual tokens per decoder layer, which hinders their deployment on resource-limited embedded devices. _(Edge AI, pruning, quantization)_
-3. **[Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523)**: Attaching large Model Context Protocol (MCP) or SDK tool catalogs (60-443+ schemas) directly to LLM agents inflates prompt length by up to 124k tokens per request, collapses tool selection accuracy on _(Edge AI, pruning, quantization)_
-4. **[From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks](https://arxiv.org/abs/2612.13175)**: Biologically inspired spiking neural networks (SNNs), combined with neuromorphic hardware, offer a promising route toward low-power, event-based computation. _(Edge AI, pruning, quantization)_
-5. **[XnYGZip: GPU-Native Spatial Coding for Error-Bounded Point Cloud Compression](https://arxiv.org/abs/2612.12789)**: GPU-accelerated scientific simulations produce massive particle datasets in device memory, making data movement and storage major output bottlenecks. _(Edge AI, pruning, quantization)_
-6. **[CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection](https://arxiv.org/abs/2612.09677)**: Accurate cyberattack classification is central to network security, yet centralized machine learning requires transmitting sensitive traffic logs to a single server, creating privacy and bandwidth ris _(Federated learning: vehicles, edge, communication)_
-7. **[LyCodec: Scaling Neural Audio Codecs for High-Bitrate Music Streaming with Coordinated Band Modeling](https://arxiv.org/abs/2612.08872)**: Neural audio codecs perform well at low bitrates, but scaling them to high-bitrate music remains underexplored: additional RVQ stages may exhibit poor utilization and provide diminishing reconstructio _(Edge AI, pruning, quantization)_
+1. **[Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework](https://arxiv.org/abs/2612.14697)**: Federated learning (FL) has been growing rapidly in recent years, thanks to its advantages in enhancing privacy and security while maintaining high accuracy. _(Federated learning: vehicles, edge, communication)_
+2. **[Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices](https://arxiv.org/abs/2612.14667)**: In this paper, we present a deep learning pipeline for multimodal emotion recognition that utilizes Swin Transformers and Dynamic Weighted Gating (SWIN-DWG), where the encoder's mechanism is designed  _(Federated learning: vehicles, edge, communication)_
+3. **[Steer-S1: Scaling World-Action Models via Steerability Pretraining](https://arxiv.org/abs/2612.15277)**: Robotic manipulation requires both task-level reasoning and precise, efficient action execution. _(Small and efficient language models)_
+4. **[Atosek: Visual-Inertial Tracking of Anonymous LED Constellations with Sub-Centimeter Accuracy](https://arxiv.org/abs/2612.15245)**: Sub-centimeter device tracking enables precise spatial input for extended reality (XR), robotics, and other applications. _(Edge AI, pruning, quantization)_
+5. **[Federated Learning with Locally Learned Spiking Neural Networks](https://arxiv.org/abs/2612.14881)**: Federated learning (FL) enables collaborative model training across distributed clients while keeping local data decentralized, making it attractive for privacy-sensitive and resource-constrained appl _(Federated learning: vehicles, edge, communication)_
+6. **[VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition](https://arxiv.org/abs/2612.14803)**: Automatic speech recognition (ASR) faces a dual divide in deployment and evaluation: cloud APIs incur recurring costs and require connectivity, server-scale models exceed mobile budgets, and mainstrea _(Edge AI, pruning, quantization)_
 
 ## Trending in AI research today
 
-- **[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://huggingface.co/papers/2612.11702)** · 77 upvotes: Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world mode _(matches: llm, agent)_
-- **[ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://huggingface.co/papers/2612.09310)** · 69 upvotes: On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. _(matches: distillation)_
-- **[ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://huggingface.co/papers/2612.09708)** · 68 upvotes: We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. _(matches: quantiz, distillation)_
-- **[LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://huggingface.co/papers/2612.11533)** · 68 upvotes: Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. _(matches: llm, transformer)_
-- **[HarnessTax: How Much Does the Harness Matter for Coding Agents?](https://huggingface.co/papers/2612.05657)** · 63 upvotes: Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. _(matches: agent)_
+- **[PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?](https://huggingface.co/papers/2612.13820)** · 113 upvotes: Vision-language models (VLMs) are increasingly used to infer human states from video. _(matches: language model)_
+- **[Coding2Anything](https://huggingface.co/papers/2612.11844)** · 107 upvotes: Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. _(matches: agent)_
+- **[CausalViT: A Native Causal Vision Encoder at Million-Token Scale](https://huggingface.co/papers/2612.11463)** · 102 upvotes: We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. _(matches: distillation, llm, agent)_
+- **[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://huggingface.co/papers/2612.12838)** · 75 upvotes: Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. _(matches: llm, language model, agent)_
+- **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://huggingface.co/papers/2612.15097)** · 48 upvotes: In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. _(matches: distillation)_
 
 ## Rising repos (created in the last 14 days)
 
-- **[NVlabs/nanolize](https://github.com/NVlabs/nanolize)** · 628 stars · Python: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
+- **[bxybfy-hash/kurolace-memory-models](https://github.com/bxybfy-hash/kurolace-memory-models)** · 16 stars: Offline Chinese embedding & 23MB tiny reranker (ONNX INT8) for mobile CPU & companion AI memory — 摆脱云端依赖，专为手机 CPU 与陪伴式 AI 记忆库微调的中文轻量粗排+精排模型
 
 ## Worth reading on Hacker News
 
-- **[Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)** · 407 points, [357 comments](https://news.ycombinator.com/item?id=50806994)
-- **[Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)** · 391 points, [154 comments](https://news.ycombinator.com/item?id=50813672)
-- **[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)** · 1133 points, [523 comments](https://news.ycombinator.com/item?id=50810966)
-- **[The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance)** · 963 points, [413 comments](https://news.ycombinator.com/item?id=50810882)
+- **[Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)** · 93 points, [100 comments](https://news.ycombinator.com/item?id=50830140)
+- **[Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games)** · 77 points, [17 comments](https://news.ycombinator.com/item?id=50837498)
+- **[GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)** · 1443 points, [314 comments](https://news.ycombinator.com/item?id=50837118)
+- **[The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)** · 1220 points, [493 comments](https://news.ycombinator.com/item?id=50826306)
 
 ---
 Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
