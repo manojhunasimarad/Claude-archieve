@@ -1,27 +1,25 @@
-# Radar · Sat 12 Dec 2026
+# Radar · Sun 13 Dec 2026
 
-_10 new items, about 5 minutes. Nothing here has been shown before._
+_8 new items, about 4 minutes. Nothing here has been shown before._
 
-**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 24 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 67 days (17 Feb)
+**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 23 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 66 days (17 Feb)
 
 ## Trending in AI research today
 
-- **[StruC: Structured SVG Generation via Contour Latent Flow](https://huggingface.co/papers/2612.15910)** · 40 upvotes: Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance.
-- **[Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast](https://huggingface.co/papers/2612.15464)** · 40 upvotes: Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully.
-- **[Multi-LoRA Training: Synchronization Is All Devices Don't Need](https://huggingface.co/papers/2612.15016)** · 40 upvotes: Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads.
-- **[MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://huggingface.co/papers/2612.16918)** · 36 upvotes: Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. _(matches: robot, quantiz)_
-- **[Code as Pixels: Language Model Programs for Better Image Diffusion](https://huggingface.co/papers/2612.17346)** · 36 upvotes: Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. _(matches: language model, agent)_
+- **[Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications](https://huggingface.co/papers/2612.13254)** · 37 upvotes: Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. _(matches: language model, agent)_
+- **[Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](https://huggingface.co/papers/2612.15230)** · 35 upvotes: A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). _(matches: agent)_
+- **[MobileRUA: An Agent Framework for Household Mobile Manipulation](https://huggingface.co/papers/2612.14377)** · 33 upvotes: Household mobile manipulation alternates between cross-room search and bimanual manipulation. _(matches: robot, llm, language model)_
+- **[Can Coding Agents Build Search Engines?](https://huggingface.co/papers/2612.16984)** · 32 upvotes: Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark  _(matches: agent)_
+- **[JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models](https://huggingface.co/papers/2612.16321)** · 32 upvotes: Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. _(matches: distillation, language model)_
 
 ## Rising repos (created in the last 14 days)
 
-- **[MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui)** · 223 stars: Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API ke
-- **[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)** · 1,025 stars · Rust: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+- **[AIofSauron/sulimo](https://github.com/AIofSauron/sulimo)** · 17 stars · Python: Sulimo: Open-source autonomous drone racing stack (ROS 2, ESKF, SE(3) control, Gate SLAM, and Gazebo+Betaflight SITL) — 5th place, 2026 AI Grand Prix Finals
 
 ## Worth reading on Hacker News
 
-- **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** · 215 points, [41 comments](https://news.ycombinator.com/item?id=50855968)
-- **[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)** · 1598 points, [881 comments](https://news.ycombinator.com/item?id=50857431)
-- **[Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)** · 787 points, [253 comments](https://news.ycombinator.com/item?id=50854703)
+- **[I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)** · 597 points, [271 comments](https://news.ycombinator.com/item?id=50870018)
+- **[The abc conjecture (pdf)](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)** · 582 points, [543 comments](https://news.ycombinator.com/item?id=50867875)
 
 ---
 Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
