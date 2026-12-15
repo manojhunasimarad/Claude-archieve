@@ -1,36 +1,42 @@
-# Radar · Mon 14 Dec 2026
+# Radar · Wed 16 Dec 2026
 
-_16 new items, about 8 minutes. Nothing here has been shown before._
+_22 new items, about 11 minutes. Nothing here has been shown before._
 
-**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 22 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 65 days (17 Feb)
+**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 20 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 63 days (17 Feb) · [IEEE ITSC 2027 papers (check the exact date)](https://ieee-itss.org/conf/itsc/) in 75 days (01 Mar)
 
 ## New papers on your topics
 
-1. **[Photonic Chern-Dirac cavity](https://arxiv.org/abs/2612.18006)**: Topological phases enable robust wave transport through bulk-boundary correspondence, but their functionalities are typically confined to lower-dimensional boundary states. _(Edge AI, pruning, quantization)_
-2. **[UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management](https://arxiv.org/abs/2612.17790)**: Accurate and deployable Li-ion battery state-of-health (SOH) estimation is critical for safe and reliable operation in electric vehicles and other applications. _(Edge AI, pruning, quantization)_
-3. **[Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers](https://arxiv.org/abs/2612.18764)**: Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline accuracy when long-context models spill into non-cacheable extern _(Edge AI, pruning, quantization)_
-4. **[FedHyperM: Modality-Sensitive Federated Hypergraph Learning for Heterogeneous Multimodal Edge Intelligence](https://arxiv.org/abs/2612.17887)**: Federated learning enables edge devices to collaboratively train models in edge-cloud environments without sharing raw sensor data. _(Federated learning: vehicles, edge, communication)_
-5. **[CoMask: Collaborative Masking in Cluster-based Decentralized Learning](https://arxiv.org/abs/2612.17610)**: Two fundamental challenges in Federated Learning (FL) are handling non-IID data and reducing communication overhead. _(Federated learning: vehicles, edge, communication)_
+1. **[Subset Selection Techniques for Robust and Efficient Machine Learning](https://arxiv.org/abs/2612.21772)**: This thesis develops principled subset selection techniques for robust and efficient machine learning across three major domains: federated learning, neural network compression, and in-context learnin _(Federated learning: vehicles, edge, communication)_
+2. **[Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models](https://arxiv.org/abs/2612.21229)**: Small language models (SLMs) offer an attractive balance between semantic understanding and inference cost for large-scale classification. _(Small and efficient language models)_
+3. **[State Tracking and Decision Reliability in Small Language Models: Evidence from Multi-Turn Graph Tasks](https://arxiv.org/abs/2612.21021)**: Small language models (SLMs) can choose a valid next action yet lose track of the work that remains. _(Small and efficient language models)_
+4. **[Hojo-TTS-Light V2 Technical Report](https://arxiv.org/abs/2612.20795)**: We present Hojo-TTS-Light V2, a lightweight streaming zero-shot text-to-speech (TTS) model based on the autoregressive diffusion model (ARDM) framework. _(Edge AI, pruning, quantization)_
+5. **[EROW: Scrubbing-Resilient On-Device Watermarking for Classification and Language Models](https://arxiv.org/abs/2612.20735)**: On-device machine learning models face growing risks of extraction and unauthorized redeployment, which puts the intellectual property of model owners at risk. _(Edge AI, pruning, quantization)_
+6. **[Semantic Feature Transferability for Federated Intrusion Detection in Heterogeneous IoMT Environments](https://arxiv.org/abs/2612.21385)**: Federated learning enables collaborative intrusion detection across Internet of Medical Things (IoMT) deployments without centralizing sensitive patient data. _(Federated learning: vehicles, edge, communication)_
+7. **[Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](https://arxiv.org/abs/2612.20965)**: As generative AI increasingly supports code generation, problem formulation and formal specification remain essential skills in programming education, yet general-purpose model responses may bypass th _(Small and efficient language models)_
+8. **[MORE-MoE: Memory-Optimized Route Expansion for Collaborative MoE Inference at the Edge](https://arxiv.org/abs/2612.20491)**: Mixture-of-Experts (MoE) models are well suited to collaborative edge inference, where expert computation is distributed across devices. _(Edge AI, pruning, quantization)_
 
 ## Trending in AI research today
 
-- **[LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://huggingface.co/papers/2612.16318)** · 123 upvotes: We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional j _(matches: distillation, agent)_
-- **[From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://huggingface.co/papers/2612.17072)** · 61 upvotes: Robot developers accumulate valuable experience when implementing and debugging tasks. _(matches: robot, distillation, agent)_
-- **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://huggingface.co/papers/2612.18627)** · 50 upvotes: Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose _(matches: edge, robot, language model)_
-- **[Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners](https://huggingface.co/papers/2612.17541)** · 39 upvotes: A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. _(matches: robot)_
-- **[Planopolis: From a Single Layout to a Realistic 3D Urban World](https://huggingface.co/papers/2612.16851)** · 35 upvotes: Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout.
+- **[OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](https://huggingface.co/papers/2612.18501)** · 101 upvotes: Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. _(matches: agent)_
+- **[ArcheOne-3D: Grounding Any 3D Object in the Wild](https://huggingface.co/papers/2612.19038)** · 68 upvotes: Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. _(matches: robot, language model)_
+- **[AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](https://huggingface.co/papers/2612.21728)** · 43 upvotes: World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. _(matches: robot, transformer)_
+- **[Action-Conditioned Video World Model as a Generalist Robotic Data Platform](https://huggingface.co/papers/2612.18985)** · 39 upvotes: A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. _(matches: robot)_
+- **[OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems](https://huggingface.co/papers/2612.19433)** · 36 upvotes: Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages. _(matches: edge, language model)_
 
 ## Rising repos (created in the last 14 days)
 
-- **[off-grid-ai/qwen4-phone](https://github.com/off-grid-ai/qwen4-phone)** · 31 stars · C: Turn the old Android phone in your drawer into your own private AI. Your coding agent sets up Qwen4-35B on it for you, and you can use it from anywhere. About 1
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** · 5,407 stars · Python: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- **[Xtardy/tinypawn](https://github.com/Xtardy/tinypawn)** · 18 stars · Python: Searchless chess transformers on a $2 ESP8266 and an ESP32-S3: one forward pass per move, no search, ~1730 on Lichess
+- **[zamansheikh/smolflock](https://github.com/zamansheikh/smolflock)** · 23 stars · Dart: Your own AI, free and private. Chat and work with AI on your own phones and computers.
 
 ## Worth reading on Hacker News
 
-- **[GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)** · 979 points, [146 comments](https://news.ycombinator.com/item?id=50888574)
-- **[I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)** · 573 points, [151 comments](https://news.ycombinator.com/item?id=50882876)
-- **[AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud)** · 103 points, [72 comments](https://news.ycombinator.com/item?id=50879674)
-- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** · 840 points, [420 comments](https://news.ycombinator.com/item?id=50889013)
-- **[Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)** · 638 points, [313 comments](https://news.ycombinator.com/item?id=50880229)
+- **[Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)** · 201 points, [103 comments](https://news.ycombinator.com/item?id=50899866)
+- **[Go Contributions in the LLM Era](https://go.dev/blog/llm-era)** · 190 points, [41 comments](https://news.ycombinator.com/item?id=50905666)
+- **[Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)** · 120 points, [58 comments](https://news.ycombinator.com/item?id=50899739)
+- **[Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)** · 74 points, [43 comments](https://news.ycombinator.com/item?id=50905922)
+- **[Skydive](https://openai.com/index/meet-skydive/)** · 1649 points, [1427 comments](https://news.ycombinator.com/item?id=50895017)
+- **[Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)** · 1178 points, [549 comments](https://news.ycombinator.com/item?id=50906571)
 
 ---
 Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
