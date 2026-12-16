@@ -1,42 +1,37 @@
 # Radar · Wed 16 Dec 2026
 
-_22 new items, about 11 minutes. Nothing here has been shown before._
+_17 new items, about 8 minutes. Nothing here has been shown before._
 
 **Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 20 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 63 days (17 Feb) · [IEEE ITSC 2027 papers (check the exact date)](https://ieee-itss.org/conf/itsc/) in 75 days (01 Mar)
 
 ## New papers on your topics
 
-1. **[Subset Selection Techniques for Robust and Efficient Machine Learning](https://arxiv.org/abs/2612.21772)**: This thesis develops principled subset selection techniques for robust and efficient machine learning across three major domains: federated learning, neural network compression, and in-context learnin _(Federated learning: vehicles, edge, communication)_
-2. **[Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models](https://arxiv.org/abs/2612.21229)**: Small language models (SLMs) offer an attractive balance between semantic understanding and inference cost for large-scale classification. _(Small and efficient language models)_
-3. **[State Tracking and Decision Reliability in Small Language Models: Evidence from Multi-Turn Graph Tasks](https://arxiv.org/abs/2612.21021)**: Small language models (SLMs) can choose a valid next action yet lose track of the work that remains. _(Small and efficient language models)_
-4. **[Hojo-TTS-Light V2 Technical Report](https://arxiv.org/abs/2612.20795)**: We present Hojo-TTS-Light V2, a lightweight streaming zero-shot text-to-speech (TTS) model based on the autoregressive diffusion model (ARDM) framework. _(Edge AI, pruning, quantization)_
-5. **[EROW: Scrubbing-Resilient On-Device Watermarking for Classification and Language Models](https://arxiv.org/abs/2612.20735)**: On-device machine learning models face growing risks of extraction and unauthorized redeployment, which puts the intellectual property of model owners at risk. _(Edge AI, pruning, quantization)_
-6. **[Semantic Feature Transferability for Federated Intrusion Detection in Heterogeneous IoMT Environments](https://arxiv.org/abs/2612.21385)**: Federated learning enables collaborative intrusion detection across Internet of Medical Things (IoMT) deployments without centralizing sensitive patient data. _(Federated learning: vehicles, edge, communication)_
-7. **[Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](https://arxiv.org/abs/2612.20965)**: As generative AI increasingly supports code generation, problem formulation and formal specification remain essential skills in programming education, yet general-purpose model responses may bypass th _(Small and efficient language models)_
-8. **[MORE-MoE: Memory-Optimized Route Expansion for Collaborative MoE Inference at the Edge](https://arxiv.org/abs/2612.20491)**: Mixture-of-Experts (MoE) models are well suited to collaborative edge inference, where expert computation is distributed across devices. _(Edge AI, pruning, quantization)_
+1. **[Reverse-Verify-then-Forward: Building Optimal Synthetic Data for Training Small Language Models on Incremental Clinical Note Generation](https://arxiv.org/abs/2612.24101)**: Training a small language model for incremental clinical note generation requires intermediate document states: partial notes reflecting what should be documented after each segment of a conversation. _(Small and efficient language models)_
+2. **[Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning](https://arxiv.org/abs/2612.23864)**: Despite their multilingual capabilities, large language models (LLMs) continue to underperform on low-resource languages such as Nepali, which is spoken by over 30 million people. _(Small and efficient language models)_
+3. **[HIVE-FL: Interactive System-Level Design-Space Exploration for Federated Vision on Heterogeneous Edge Cluster](https://arxiv.org/abs/2612.23255)**: Deploying federated learning (FL) for vision on heterogeneous edge clusters requires balancing accuracy, latency, energy, and client fairness, but benchmarks report static measurements and interactive _(Federated learning: vehicles, edge, communication)_
+4. **[Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](https://arxiv.org/abs/2612.25092)**: Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. _(Small and efficient language models)_
+5. **[Learning-Aware Rate Splitting for Decentralized Federated Learning over Wireless Graphs](https://arxiv.org/abs/2612.20297)**: Wireless decentralized federated learning (DFL) is fundamentally limited by heterogeneous neighborhood links. _(Federated learning: vehicles, edge, communication)_
+6. **[Quadratic Dirac fermions and spin-Chern topology in two-dimensional antiferromagnetic CrTe](https://arxiv.org/abs/2612.20040)**: The interplay between magnetic order and band topology has attracted considerable interest in condensed-matter physics. _(Edge AI, pruning, quantization)_
+7. **[Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models](https://arxiv.org/abs/2612.24987)**: Conventional atomistic simulations repeatedly "open the box": each femtosecond projects matter onto real-space coordinates, rebuilds graphs, and recomputes ground-state electrons or static descriptors _(Edge AI, pruning, quantization)_
+8. **[Information geometry for training-free screening and retraining-free pruning of optical neural networks](https://arxiv.org/abs/2612.23576)**: The performance of an optical neural network (ONN) is set not only by its trained parameters but also by its physical configuration-the number, size, and arrangement of its optical elements. _(Edge AI, pruning, quantization)_
 
 ## Trending in AI research today
 
-- **[OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](https://huggingface.co/papers/2612.18501)** · 101 upvotes: Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. _(matches: agent)_
-- **[ArcheOne-3D: Grounding Any 3D Object in the Wild](https://huggingface.co/papers/2612.19038)** · 68 upvotes: Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. _(matches: robot, language model)_
-- **[AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](https://huggingface.co/papers/2612.21728)** · 43 upvotes: World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. _(matches: robot, transformer)_
-- **[Action-Conditioned Video World Model as a Generalist Robotic Data Platform](https://huggingface.co/papers/2612.18985)** · 39 upvotes: A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. _(matches: robot)_
-- **[OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems](https://huggingface.co/papers/2612.19433)** · 36 upvotes: Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages. _(matches: edge, language model)_
+- **[360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573)** · 149 upvotes: Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every vie _(matches: segmentation)_
+- **[NexTron: Next-Generation Training Engine for Frontier Models](https://huggingface.co/papers/2612.20313)** · 96 upvotes: The cost of advancing frontier intelligence depends as much on software as on hardware.
+- **[HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://huggingface.co/papers/2612.22396)** · 62 upvotes: Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. _(matches: agent)_
+- **[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://huggingface.co/papers/2612.22951)** · 54 upvotes: We aim for a world that is not authored in advance but grows wherever the user goes. _(matches: agent)_
+- **[Thanks for Failing: Better Test-Time Search from Wrong Attempts](https://huggingface.co/papers/2612.21487)** · 54 upvotes: Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. _(matches: llm)_
 
 ## Rising repos (created in the last 14 days)
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** · 5,407 stars · Python: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- **[Xtardy/tinypawn](https://github.com/Xtardy/tinypawn)** · 18 stars · Python: Searchless chess transformers on a $2 ESP8266 and an ESP32-S3: one forward pass per move, no search, ~1730 on Lichess
-- **[zamansheikh/smolflock](https://github.com/zamansheikh/smolflock)** · 23 stars · Dart: Your own AI, free and private. Chat and work with AI on your own phones and computers.
+- **[Solenvo/sparrow](https://github.com/Solenvo/sparrow)** · 26 stars · Python: Real-time object detection and instance segmentation in just 2.72M parameters. Apache 2.0 code and weights
 
 ## Worth reading on Hacker News
 
-- **[Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)** · 201 points, [103 comments](https://news.ycombinator.com/item?id=50899866)
-- **[Go Contributions in the LLM Era](https://go.dev/blog/llm-era)** · 190 points, [41 comments](https://news.ycombinator.com/item?id=50905666)
-- **[Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)** · 120 points, [58 comments](https://news.ycombinator.com/item?id=50899739)
-- **[Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)** · 74 points, [43 comments](https://news.ycombinator.com/item?id=50905922)
-- **[Skydive](https://openai.com/index/meet-skydive/)** · 1649 points, [1427 comments](https://news.ycombinator.com/item?id=50895017)
-- **[Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)** · 1178 points, [549 comments](https://news.ycombinator.com/item?id=50906571)
+- **[We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/)** · 891 points, [304 comments](https://news.ycombinator.com/item?id=50913048)
+- **[OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)** · 934 points, [326 comments](https://news.ycombinator.com/item?id=50909348)
+- **[Rtings discovers TV firmware mentioning their name, used to cheat during testing (video)](https://www.youtube.com/watch?v=1Lka-hNXP74)** · 774 points, [209 comments](https://news.ycombinator.com/item?id=50912948)
 
 ---
 Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
