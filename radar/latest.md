@@ -1,39 +1,40 @@
-# Radar · Mon 21 Dec 2026
+# Radar · Tue 22 Dec 2026
 
-_19 new items, about 10 minutes. Nothing here has been shown before._
+_20 new items, about 10 minutes. Nothing here has been shown before._
 
-**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 15 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 58 days (17 Feb) · [IEEE ITSC 2027 papers (check the exact date)](https://ieee-itss.org/conf/itsc/) in 70 days (01 Mar)
+**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) in 14 days (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 57 days (17 Feb) · [IEEE ITSC 2027 papers (check the exact date)](https://ieee-itss.org/conf/itsc/) in 69 days (01 Mar)
 
 ## New papers on your topics
 
-1. **[Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](https://arxiv.org/abs/2612.31103)**: Mixture-of-Experts (MoE) models offer high model capacity with relatively low computation per token, making them attractive for on-device large language model inference. _(Edge AI, pruning, quantization)_
-2. **[MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM](https://arxiv.org/abs/2612.30703)**: We present MiND-SLAM, the first neural dense SLAM system that runs entirely on an ultra-low-power microcontroller unit (MCU): a device 3-4 orders of magnitude less capable than the GPUs required for e _(Edge AI, pruning, quantization)_
-3. **[SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators](https://arxiv.org/abs/2612.31236)**: Edge artificial intelligence systems require both efficient inference and reliable prediction. _(Edge AI, pruning, quantization)_
-4. **[Globally Convergent Federated LQR for Heterogeneous Dynamics](https://arxiv.org/abs/2612.31165)**: We study the client drift issue in the federated LQR problem with heterogeneous dynamical systems. _(Federated learning: vehicles, edge, communication)_
-5. **[Communication-Efficient Federated Learning via Global Dynamic Projection](https://arxiv.org/abs/2612.30475)**: Federated learning (FL) has received widespread attention due to its distributed training and privacy protection. _(Federated learning: vehicles, edge, communication)_
+1. **[A Mobility-Centered Survey of Federated Learning in Mobile Networks: Challenges, Taxonomy, Applications, and Open Issues](https://arxiv.org/abs/2612.34170)**: Federated learning (FL) enables mobile clients to train a shared model while keeping raw data local. _(Federated learning: vehicles, edge, communication)_
+2. **[Interpretable classifiers teach a small language model to predict context-dependent perturbation response](https://arxiv.org/abs/2612.33432)**: Predicting from baseline transcriptomics which cancer models are sensitive to a perturbation underpins drug discovery. _(Small and efficient language models)_
+3. **[Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566)**: Pre-trained models increasingly have to run on devices with far less memory, compute and energy than went into training them, and pruning, which removes parts of a trained model, is the usual way to m _(Edge AI, pruning, quantization)_
+4. **[Can Small Language Models Detect Hate Speech? When Humans and Models Disagree](https://arxiv.org/abs/2612.32045)**: Although small open language models (SLMs) offer an accessible alternative to proprietary systems for hate-speech detection, evaluation against gold labels obscures variation in how hate speech is def _(Small and efficient language models)_
+5. **[MoE-Suika: Reusing Quantized Draft Weights for Lossless MoE Expert Offloading](https://arxiv.org/abs/2612.32217)**: Expert offloading lets a GPU serve a mixture-of-experts (MoE) model whose weights exceed device memory, but host-to-device (H2D) transfers over PCIe can limit throughput. _(Edge AI, pruning, quantization)_
+6. **[CAMERA: Cyber Attack ModEling and Risk Analysis for Power Grids with Distributed Energy Resources](https://arxiv.org/abs/2612.32375)**: Distributed Energy Resources (DERs), including small scale generation, storage, and controllable loads, are increasingly integral to modern electric distribution systems. _(Edge AI, pruning, quantization)_
 
 ## Trending in AI research today
 
-- **[Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents](https://huggingface.co/papers/2612.10994)** · 35 upvotes: Environment scaling expands the set of executable tasks available for training terminal agents. _(matches: agent)_
-- **[BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](https://huggingface.co/papers/2611.09218)** · 30 upvotes: Automated harness optimization improves agents by learning from trajectories and task feedback. _(matches: agent)_
-- **[Apriel Agent Preview: Efficient Post-Training for Enterprise Agents](https://huggingface.co/papers/2612.25636)** · 29 upvotes: We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. _(matches: distillation, agent)_
-- **[StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching](https://huggingface.co/papers/2612.29130)** · 25 upvotes: Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye.
-- **[Delta3R: Delta Memory for Streaming 3D Reconstruction](https://huggingface.co/papers/2612.31363)** · 23 upvotes: Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams.
+- **[Demystifying Thinking With Images](https://huggingface.co/papers/2612.12272)** · 142 upvotes: Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence.
+- **[Can Video Generation Models Really Learn to Reason?](https://huggingface.co/papers/2612.19990)** · 61 upvotes: Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning.
+- **[TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents](https://huggingface.co/papers/2612.28863)** · 46 upvotes: Modern software and terminal agents are post-trained and evaluated inside uniform "greenhouse" containers with permissive defaults, creating a structural train-inference environment mismatch that hide _(matches: agent)_
+- **[CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://huggingface.co/papers/2612.18102)** · 41 upvotes: LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contaminat _(matches: llm, agent)_
+- **[Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training](https://huggingface.co/papers/2612.29491)** · 36 upvotes: Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. _(matches: agent)_
 
 ## Rising repos (created in the last 14 days)
 
-- **[zhu-j-faceonlive/Chotu-TTS](https://github.com/zhu-j-faceonlive/Chotu-TTS)** · 115 stars · JavaScript: One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for L
-- **[XHToken/spark-ace-harness](https://github.com/XHToken/spark-ace-harness)** · 23 stars · JavaScript: Edge models need edge-native agent harnesses — SparkACEHarness for 1.7B local models: decode guardrails, declarative skills, on-device redaction & OfficeBench.
-- **[nejdetkadir/arduino-nano-lm](https://github.com/nejdetkadir/arduino-nano-lm)** · 21 stars · C: A 13.6K-parameter transformer running bit-exact on an Arduino Nano (2 KB RAM), generating Turkish place names
-- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** · 1,262 stars · TypeScript: Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
+- **[yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas)** · 1,328 stars · Swift: 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence
+- **[agentex-ai/SonicDecision](https://github.com/agentex-ai/SonicDecision)** · 67 stars · Python: 🔱SonicDecision — Pure-JEPA multilingual System-1 decision routing (63.5–327.3 MiB, 85.95% acc, 87.67% OOD, 3,567 QPS, calibrated System-2 cascade, multimodal & 
+- **[getcheap-dev/get-cheap-claude](https://github.com/getcheap-dev/get-cheap-claude)** · 897 stars · Astro: Claude API 中转测评｜AI中转站分组对比
 
 ## Worth reading on Hacker News
 
-- **[EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)** · 233 points, [106 comments](https://news.ycombinator.com/item?id=50984235)
-- **[OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)** · 164 points, [95 comments](https://news.ycombinator.com/item?id=50984133)
-- **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)** · 92 points, [3 comments](https://news.ycombinator.com/item?id=50982646)
-- **[Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)** · 1522 points, [617 comments](https://news.ycombinator.com/item?id=50976255)
-- **[Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/)** · 1148 points, [558 comments](https://news.ycombinator.com/item?id=50983207)
+- **[Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)** · 661 points, [240 comments](https://news.ycombinator.com/item?id=50996047)
+- **[Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)** · 353 points, [133 comments](https://news.ycombinator.com/item?id=50989948)
+- **[4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)** · 302 points, [90 comments](https://news.ycombinator.com/item?id=50992330)
+- **[LibreOffice is and will always be free and open source software](https://fosstodon.org/@libreoffice/117818128695322872)** · 63 points, [2 comments](https://news.ycombinator.com/item?id=50990243)
+- **["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)** · 1758 points, [522 comments](https://news.ycombinator.com/item?id=50999227)
+- **[Not a great way for paying back what you learned from others](https://twitter.com/arthurmensch/status/2134902728568774739)** · 1335 points, [555 comments](https://news.ycombinator.com/item?id=50988103)
 
 ---
 Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
