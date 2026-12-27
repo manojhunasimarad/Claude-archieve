@@ -1,28 +1,27 @@
-# Radar · Sat 26 Dec 2026
+# Radar · Sun 27 Dec 2026
 
-_11 new items, about 6 minutes. Nothing here has been shown before._
+_10 new items, about 5 minutes. Nothing here has been shown before._
 
-**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) **in 10 days** (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 53 days (17 Feb) · [IEEE ITSC 2027 papers (check the exact date)](https://ieee-itss.org/conf/itsc/) in 65 days (01 Mar)
+**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) **in 9 days** (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 52 days (17 Feb) · [IEEE ITSC 2027 papers (check the exact date)](https://ieee-itss.org/conf/itsc/) in 64 days (01 Mar)
 
 ## Trending in AI research today
 
-- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://huggingface.co/papers/2612.41291)** · 134 upvotes: Coding agents can now turn natural language descriptions into playable 3D games. _(matches: agent)_
-- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://huggingface.co/papers/2612.41450)** · 104 upvotes: Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. _(matches: language model, agent)_
-- **[Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://huggingface.co/papers/2612.31967)** · 79 upvotes: Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and o _(matches: agent)_
-- **[Omni-Agent: Harnessing Agents for Any Modality](https://huggingface.co/papers/2612.35524)** · 52 upvotes: The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. _(matches: llm, agent)_
-- **[Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](https://huggingface.co/papers/2612.39353)** · 47 upvotes: We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. _(matches: agent)_
+- **[Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization](https://huggingface.co/papers/2612.36232)** · 54 upvotes: Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. _(matches: language model, segmentation)_
+- **[EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works](https://huggingface.co/papers/2612.34004)** · 39 upvotes: Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or e _(matches: robot, agent)_
+- **[WorldVerse: Any Views To Compose, One World To Traverse](https://huggingface.co/papers/2612.39578)** · 37 upvotes: Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes.
+- **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://huggingface.co/papers/2612.41368)** · 34 upvotes: Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and contex _(matches: distillation, llm, agent)_
+- **[Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation](https://huggingface.co/papers/2612.37032)** · 34 upvotes: Human egocentric video captures dexterous manipulation at scale. _(matches: robot)_
 
 ## Rising repos (created in the last 14 days)
 
-- **[oktin-labs/oktin](https://github.com/oktin-labs/oktin)** · 48 stars · Rust: Headless LLM inference engine (Rust runtime + native GPU kernels) — 1.13 MiB, direct SafeTensors, private by default.
+- **[lucialuka/DroneLab](https://github.com/lucialuka/DroneLab)** · 44 stars · Python: Open source 3D physics real world simulation and online Reinforcement Learning (RL) platform for training autonomous drone with low latency local AI systems tha
 
 ## Worth reading on Hacker News
 
-- **[Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only)** · 94 points, [90 comments](https://news.ycombinator.com/item?id=51055600)
-- **[Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)** · 77 points, [10 comments](https://news.ycombinator.com/item?id=51051890)
-- **[The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)** · 74 points, [14 comments](https://news.ycombinator.com/item?id=51050198)
-- **[Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)** · 1452 points, [462 comments](https://news.ycombinator.com/item?id=51046440)
-- **[Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)** · 968 points, [328 comments](https://news.ycombinator.com/item?id=51052051)
+- **[Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)** · 254 points, [143 comments](https://news.ycombinator.com/item?id=51062008)
+- **[Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)** · 230 points, [148 comments](https://news.ycombinator.com/item?id=51062125)
+- **[Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)** · 1602 points, [1130 comments](https://news.ycombinator.com/item?id=51061881)
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** · 961 points, [386 comments](https://news.ycombinator.com/item?id=51062875)
 
 ---
 Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
