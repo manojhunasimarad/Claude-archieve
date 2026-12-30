@@ -1,36 +1,40 @@
-# Radar · Tue 29 Dec 2026
+# Radar · Wed 30 Dec 2026
 
-_16 new items, about 8 minutes. Nothing here has been shown before._
+_20 new items, about 10 minutes. Nothing here has been shown before._
 
-**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) **in 7 days** (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 50 days (17 Feb) · [IEEE ITSC 2027 papers (check the exact date)](https://ieee-itss.org/conf/itsc/) in 62 days (01 Mar)
+**Deadlines:** [COMSNETS 2027 conference, Bengaluru](https://www.comsnets.org/) **in 6 days** (05 Jan) · [NCC 2027 at IISc Bengaluru](https://ece.iisc.ac.in/~ncc2027/) in 49 days (17 Feb) · [IEEE ITSC 2027 papers (check the exact date)](https://ieee-itss.org/conf/itsc/) in 61 days (01 Mar)
 
 ## New papers on your topics
 
-1. **[QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference](https://arxiv.org/abs/2612.44512)**: On-device large language model (LLM) inference enables low-latency and privacy-preserving computation but faces challenges from limited memory capacity and bandwidth. _(Edge AI, pruning, quantization)_
-2. **[Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents](https://arxiv.org/abs/2612.42494)**: Deploying large foundation models in embodied federated edge networks faces a dual bottleneck: the uplink volume of parameter-efficient fine-tuning exceeds the capacity of bandwidth-constrained wirele _(Federated learning: vehicles, edge, communication)_
-3. **[Lightweight Audio Deepfake Detection with Robust Cross-Dataset Generalization](https://arxiv.org/abs/2612.41698)**: Audio deepfake detectors achieve strong results on standard benchmarks such as ASVspoof 2019, yet degrade substantially on data from unseen sources, recording conditions, and generation methods. _(Edge AI, pruning, quantization)_
-4. **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)**: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. _(Edge AI, pruning, quantization)_
-5. **[Measure the Cheap Classifier First: When Does a Mesh of Small Language Models Pay Off?](https://arxiv.org/abs/2612.45058)**: When is it worth passing a request from a cheap classifier to a larger language model? We study this in SLMesh, where a TF-IDF classifier answers when confident and a prompted, untuned 7B or 8B model  _(Small and efficient language models)_
-6. **[Orrery: Structure-Aware Sparse Emulation with a Zero-FP64 Tensor Core Datapath](https://arxiv.org/abs/2612.44817)**: Scientific sparse matrix multiplication requires IEEE-754 double precision (FP64) accuracy, whereas consumer and inference graphics processing units (GPUs) provide 1:64 native FP64 throughput or omit  _(Edge AI, pruning, quantization)_
-7. **[CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback](https://arxiv.org/abs/2612.44518)**: An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. _(Small and efficient language models)_
-8. **[DetVIB: Task-Aware Pruning via Variational Information Bottleneck for Object Detection](https://arxiv.org/abs/2612.42308)**: Modern object detectors achieve strong accuracy by relying on large backbones and computationally expensive prediction heads, which limit their practical deployment, particularly on resource-constrain _(Edge AI, pruning, quantization)_
+1. **[SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](https://arxiv.org/abs/2612.46551)**: Deploying small language models (0.8B-8B-A1B) on mobile devices is constrained by LPDDR5 bandwidth, RAM/storage budgets, and uneven CPU/GPU kernel coverage. _(Edge AI, pruning, quantization)_
+2. **[Robust Covert Communications in UAV Swarm-Assisted Heterogeneous IoT Networks](https://arxiv.org/abs/2612.45292)**: Heterogeneous Internet of Things (IoT) networks assisted by unmanned aerial vehicles (UAVs) operate across diverse protocols (e.g., WiFi, LoRa, and Zigbee) to collect and offload data from distributed _(Federated learning: vehicles, edge, communication)_
+3. **[uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting](https://arxiv.org/abs/2612.47137)**: Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. _(Federated learning: vehicles, edge, communication)_
+4. **[LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models](https://arxiv.org/abs/2612.47034)**: Software vulnerability detection at function level remains a high-value but unreliable target for deep learning, and large language models that improve accuracy are often too costly or too slow for CI _(Small and efficient language models)_
+5. **[Machine-Checked Lower Bounds for Private and Byzantine-Robust Aggregation](https://arxiv.org/abs/2612.45690)**: Robust aggregation rules for federated learning come with upper bounds on their error. _(Federated learning: vehicles, edge, communication)_
+6. **[Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models](https://arxiv.org/abs/2612.45380)**: Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accept _(Small and efficient language models)_
+7. **[Statistical Inference for Federated Learning with Compressed Communication and Decayed Error Feedback](https://arxiv.org/abs/2612.43280)**: Federated learning often compresses the gradients that clients send and stores the discarded part in a local memory, to be added back later. _(Federated learning: vehicles, edge, communication)_
+8. **[Random Reshuffling: General Analysis And Improved Rates](https://arxiv.org/abs/2612.42798)**: Random reshuffling (RR) is a widely used sampling strategy in finite-sum optimization whose convergence behavior differs fundamentally from that of independent stochastic gradient methods. _(Federated learning: vehicles, edge, communication)_
 
 ## Trending in AI research today
 
-- **[Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://huggingface.co/papers/2612.37610)** · 30 upvotes: When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. _(matches: robot, agent)_
-- **[Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training](https://huggingface.co/papers/2612.38888)** · 25 upvotes: Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. _(matches: llm)_
-- **[See2Work: Benchmarking Working Agents in Realistic Visual Workspaces](https://huggingface.co/papers/2612.39200)** · 23 upvotes: AGI holds the promise of freeing people from the burden of work. _(matches: agent)_
-- **[ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://huggingface.co/papers/2612.38455)** · 22 upvotes: Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. _(matches: transformer)_
-- **[MoRA-World: A World Robots Can Practice In](https://huggingface.co/papers/2612.40964)** · 21 upvotes: Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. _(matches: robot, agent)_
+- **[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://huggingface.co/papers/2612.44721)** · 74 upvotes: We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressiv _(matches: agent)_
+- **[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://huggingface.co/papers/2612.45408)** · 61 upvotes: Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. _(matches: agent)_
+- **[When Agents Can Rewrite Model Weights](https://huggingface.co/papers/2612.44245)** · 60 upvotes: Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for m _(matches: llm, agent)_
+- **[YiMu: Direct Your Avatar in Real Time with Versatile Control](https://huggingface.co/papers/2612.45409)** · 53 upvotes: Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. _(matches: distillation)_
+- **[Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement](https://huggingface.co/papers/2612.43788)** · 33 upvotes: Reliable evaluation is central to self-improving agents. _(matches: agent)_
 
 ## Rising repos (created in the last 14 days)
 
-- **[oy-ai/konyok](https://github.com/oy-ai/konyok)** · 783 stars · Rust: Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batch
+- **[sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee)** · 783 stars · TypeScript: The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.
+- **[Feanor-Labs/kirinki](https://github.com/Feanor-Labs/kirinki)** · 30 stars · C++: Speech-to-text SDK for iOS, Android, macOS, and Python (Swift, Kotlin, C++): 135 MB 12-language Kirinki-Global & 74 MB Kirinki-110M
 
 ## Worth reading on Hacker News
 
-- **[I'm Exhausted](https://news.ycombinator.com/item?id=51083345)** · 2045 points, [853 comments](https://news.ycombinator.com/item?id=51083345)
-- **[Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)** · 1970 points, [569 comments](https://news.ycombinator.com/item?id=51086611)
+- **[Small, quirky, needy: building language models from scratch (video)](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)** · 266 points, [33 comments](https://news.ycombinator.com/item?id=51106023)
+- **[Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)** · 252 points, [183 comments](https://news.ycombinator.com/item?id=51104927)
+- **[Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)** · 103 points, [13 comments](https://news.ycombinator.com/item?id=51102137)
+- **[Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)** · 1636 points, [824 comments](https://news.ycombinator.com/item?id=51104011)
+- **[A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)** · 1055 points, [435 comments](https://news.ycombinator.com/item?id=51109070)
 
 ---
 Sources: arXiv ok · Hugging Face ok · Hacker News ok · GitHub ok. Edit topics in `radar/config.json`.
